@@ -1,0 +1,4 @@
+build/
+pdk
+__pycache__/
+*.vcd
